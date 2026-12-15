@@ -1,13 +1,20 @@
 {
-    "version":  "2026-12-15-155326",
+    "version":  "2026-12-15-160944",
     "rotation":  90,
     "muted":  true,
     "items":  [
                   {
-                      "title":  "01_welcome_sample",
-                      "url":  "01_welcome_sample.mp4",
-                      "filename":  "01_welcome_sample.mp4",
-                      "sha256":  "3dcd6c4eb464c447712b34a077cae5f34b4c73f15ff610c9258b4ec4e0d493f6",
+                      "title":  "01_la_tapatia_merry_christmas",
+                      "url":  "01_la_tapatia_merry_christmas.mp4",
+                      "filename":  "01_la_tapatia_merry_christmas.mp4",
+                      "sha256":  "a318720b1a509c16b53f50fffbbfa73231fbc8195bccbdc4a88e68d153d6bcd0",
+                      "enabled":  true
+                  },
+                  {
+                      "title":  "02_gran_marnier_corona_rita",
+                      "url":  "02_gran_marnier_corona_rita.mp4",
+                      "filename":  "02_gran_marnier_corona_rita.mp4",
+                      "sha256":  "0e108ef0bf1ed7ba3db970d460235dd866544f9cfbccfa28daad1df3b63fccf1",
                       "enabled":  true
                   }
               ]
