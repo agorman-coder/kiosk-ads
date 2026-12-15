@@ -1,0 +1,14 @@
+{
+    "version":  "2026-12-15-155326",
+    "rotation":  90,
+    "muted":  true,
+    "items":  [
+                  {
+                      "title":  "01_welcome_sample",
+                      "url":  "01_welcome_sample.mp4",
+                      "filename":  "01_welcome_sample.mp4",
+                      "sha256":  "3dcd6c4eb464c447712b34a077cae5f34b4c73f15ff610c9258b4ec4e0d493f6",
+                      "enabled":  true
+                  }
+              ]
+}
