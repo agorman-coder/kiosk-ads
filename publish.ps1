@@ -7,7 +7,7 @@
 #>
 param(
     [ValidateSet(0, 90, 180, 270)]
-    [int]$Rotation = 90,
+    [int]$Rotation = 270,
     [bool]$Muted = $true,
     [string]$Branch = "main",
     [switch]$NoPush
