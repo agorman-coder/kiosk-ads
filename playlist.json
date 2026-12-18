@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-18-132200",
+    "version":  "2026-12-18-151021",
     "rotation":  270,
     "muted":  true,
     "items":  [
@@ -22,6 +22,13 @@
                       "url":  "03_la_tapatia_mariachi_vargas.mp4",
                       "filename":  "03_la_tapatia_mariachi_vargas.mp4",
                       "sha256":  "d8c3417feaec35c9ac1b871996abfd58833d14f046fc4d5fbe03dd9fe45e6619",
+                      "enabled":  true
+                  },
+                  {
+                      "title":  "04_la_tapatia_molcajete",
+                      "url":  "04_la_tapatia_molcajete.mp4",
+                      "filename":  "04_la_tapatia_molcajete.mp4",
+                      "sha256":  "5746018602dbdf222e351c436384d3dc5a7e8f73ef32c3b927116d0c6bf45661",
                       "enabled":  true
                   }
               ]
