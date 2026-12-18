@@ -1,5 +1,5 @@
 {
-    "version":  "2026-12-16-112153",
+    "version":  "2026-12-18-132200",
     "rotation":  270,
     "muted":  true,
     "items":  [
@@ -15,6 +15,13 @@
                       "url":  "02_gran_marnier_corona_rita.mp4",
                       "filename":  "02_gran_marnier_corona_rita.mp4",
                       "sha256":  "0e108ef0bf1ed7ba3db970d460235dd866544f9cfbccfa28daad1df3b63fccf1",
+                      "enabled":  true
+                  },
+                  {
+                      "title":  "03_la_tapatia_mariachi_vargas",
+                      "url":  "03_la_tapatia_mariachi_vargas.mp4",
+                      "filename":  "03_la_tapatia_mariachi_vargas.mp4",
+                      "sha256":  "d8c3417feaec35c9ac1b871996abfd58833d14f046fc4d5fbe03dd9fe45e6619",
                       "enabled":  true
                   }
               ]
